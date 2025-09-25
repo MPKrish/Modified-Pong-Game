@@ -138,6 +138,10 @@ Pongo_Redesign-/
 - **Platform**: Windows, macOS, Linux
 - **Performance**: Optimized for 60 FPS gameplay
 
+### Screenshots
+<img width="1870" height="1051" alt="image" src="https://github.com/user-attachments/assets/52fdd74a-1d02-4674-a028-1d46f6d8c3ba" />
+
+
 ## 📝 License & Credits
 
 This enhanced Pong implementation builds upon the classic game design with modern features and visual enhancements. All modifications and improvements are documented in this README for easy understanding and further development.
